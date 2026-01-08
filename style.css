@@ -1,0 +1,375 @@
+* {
+    margin: 0px;
+    padding: 0px;
+}
+
+.body {
+    background-color: black;
+    height: 100vh;
+width: 100vw;
+}
+
+.maincontainer {
+    display: flex;
+    position: relative;
+ 
+}
+
+.titlebar {
+    height: 10vh;
+    display: flex;
+    align-items: center;
+}
+
+.titlebar img {
+    height: 33px;
+    width: 33px;
+    margin: 20px 25px;
+    align-items: center;
+    justify-content: center;
+}
+
+.greycircle {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 50px;
+    width: 50px;
+    border-radius: 50px;
+    margin: 15px 0px;
+}
+/* .greycircle:hover{
+     height: 53px;
+    width: 53px;
+} */
+.greycircle img{
+    filter: invert(1);
+   height: 30px;
+   width: 30px;
+   cursor: pointer;
+}
+
+.searchbox {
+    height: 50px;
+    width: 465px;
+    margin: 10px;
+    border-radius: 25px;
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+}
+.searchbox:hover{
+    background-color: rgba(128, 128, 128, 0.242);
+}
+
+.searchbox img {
+    height: 25px;
+    width: 25px;
+    filter: invert(1);
+    margin: 0px 15px;
+}
+
+.searchbox p {
+    color: rgb(190, 190, 190);
+    font-family: sans-serif;
+    font-weight: 300;
+}
+
+.firstlist {
+    align-items: center;
+    font-size: 14.5px;
+    margin: 70px;
+    display: flex;
+    gap: 10px;
+    list-style-type: none;
+    font-family: sans-serif;
+    color: rgb(190, 190, 190);
+    font-weight: 780;
+}
+
+.firstlist li {
+    cursor: pointer;
+}
+
+
+.seclist {
+    align-items: center;
+    font-size: 12.5px;
+    display: flex;
+    gap: 10px;
+    list-style-type: none;
+    color: white;
+    font-family: sans-serif;
+    color: rgb(190, 190, 190);
+    font-weight: 700;
+    gap: 50px;
+    margin: 0px;
+}
+
+.seclist li {
+    cursor: pointer;
+}
+
+.btn1 {
+    margin: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 30px;
+    height: 52px;
+    width: 117px;
+    font-weight: 700;
+    font-size: 16px;
+    cursor: pointer;
+    background-color: white;
+}
+.btn1:hover{
+    height: 55px;
+    width: 120px;
+}
+
+  
+
+.sidesec{
+    position: relative;
+}
+
+
+.uppersec {
+    background-color: rgba(128, 128, 128, 0.16);
+    width: 34vw;
+    height: 40vh;
+    margin: 0px 5px;
+    overflow: scroll;
+    scrollbar-width: none;
+    position: relative;
+}
+
+.uppersec ul{
+      margin: 25px;
+      list-style-type: none;
+}
+
+.heading1{
+    margin: 25px 20px;
+    font-weight: 700;
+}
+
+.sidebox{
+    display: flex;
+    height: 140px;
+    width: 420px;
+    margin: 25px 5px;
+    background-color: rgba(128, 128, 128, 0.1);
+}
+
+.t1{
+   font-weight: 700;
+}
+.t2{
+    margin: 10px 0px;
+    font-size: small;
+    font-weight: 500;
+}
+.btn2{
+    margin: 10px 0px;
+    padding: 8px;
+    font-weight: 600;
+    border-radius: 20px;
+    cursor: pointer;
+}
+.btn2:hover{
+   padding: 9px;
+}
+.btn3{
+    margin: 10px 0px;
+    padding: 8px;
+    font-weight: 600;
+    border-radius: 20px;
+    cursor: pointer;
+}
+.btn3:hover{
+    padding: 9px;
+}
+.lowersec{
+    margin: 10px 6px;
+    height:100%;
+    width: 34%;
+    background-color: rgba(128, 128, 128, 0.16);
+    position: fixed;
+}
+
+.secondsec {
+    display: flex;
+    width: 66vw;
+    height: 88vh;
+    margin: 0px 5px;
+    position: relative;
+    max-width: 66vw;
+    max-height: 80vh;
+    overflow-y: scroll;   
+    flex-wrap: wrap;
+    scrollbar-width: none;
+    scroll-behavior: smooth;
+}
+.secondsec ul{
+    list-style-type: none;
+}
+.heading2{
+    margin: 30px 45px;
+    font-weight: 600;
+}
+.heading2:hover{
+    text-decoration: underline;
+}
+.songlist{
+    margin: 0px 40px;
+     max-width: 62vw;
+    overflow: scroll;
+    scroll-behavior: smooth;
+    scrollbar-width: none;
+    position: absolute;
+}
+.songboxes{
+    display: flex;
+    gap: 10px;
+}
+.songbox{
+    height: 250px;
+    width: 180px;
+    display: flex;
+    justify-content: center;
+    position: relative;
+    
+}
+.songbox:hover{
+     background-color: rgba(128, 128, 128, 0.144);
+     
+}
+.songbox ul{ 
+    list-style-type: none;
+}
+.songbox img{
+    height: 160px;
+    width: 160px;
+    margin: 10px;
+}
+.songname{
+    margin: 0px 10px;
+    font-weight: bold;
+}
+.singer{
+ margin: 0px 10px;
+ color: gray;
+ font-weight: bold;
+}
+.playbutton{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 50px;
+    width: 50px;
+    background-color: rgb(8, 230, 8);
+   position: absolute;
+   border-radius: 100px;
+   top: 110px;
+   right: 15px;
+   opacity: 0;
+   transition: all ease-in;
+}
+.playbutton:hover{
+    
+    opacity: 1;
+}
+.playbutton img{
+    height: 20px;
+    width: 20px;
+}
+
+.heading3{
+    margin: 40px 45px;
+    font-weight: 600;
+    position: relative;
+    top: 250px;
+}
+.artistlist{
+    margin: 0px 40px;
+    top: 0px;
+    max-width: 30vw;
+}
+.artistboxes{
+    top: 400px;
+    display: flex;
+    gap: 10px;
+    position: absolute;
+    
+}
+.artistbox{
+    height: 250px;
+    width: 180px;
+    display: flex;
+    justify-content: center;
+    
+}
+.artistbox:hover{
+     background-color: rgba(128, 128, 128, 0.144);
+}
+.artistbox ul{ 
+    list-style-type: none;
+}
+.artistbox img{
+    border-radius: 100px;
+    height: 160px;
+    width: 160px;
+    margin: 10px;
+}
+.artistname{
+    margin: 0px 10px;
+    font-weight: bold;
+    cursor: pointer;
+}
+.profile{
+ margin: 0px 10px;
+ color: gray;
+ font-weight: bold;
+}
+.playbar{
+    position: fixed;
+    background-color:rgb(40, 40, 40);
+    width: 100%;
+    height: 50px;
+    padding: 5px;
+    bottom: 0;
+    display: flex;
+    align-items: center;
+}
+.prevbtn{
+    position: absolute;
+    left: 370px;
+}
+.plybtn{
+    position: absolute;
+    left: 420px;
+}
+.nextbtn{
+    position: absolute;
+    left: 470px;
+}
+.prevbtn img{
+    height: 40px;
+    width: 40px;
+    filter: invert(1);
+}
+.plybtn img{
+    height: 40px;
+    width: 40px;
+    filter: invert(1);
+
+}
+.nextbtn img{
+    height: 40px;
+    width: 40px;
+    transform: scaleX(-1);
+    filter: invert(1);
+
+}

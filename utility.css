@@ -1,0 +1,29 @@
+.blackbg{
+    background-color: black;
+}
+.greybg{
+ background-color: rgba(128, 128, 128, 0.144);
+}
+.roundborder{
+    border-radius: 10px;
+}
+.font{
+    font-family: sans-serif;
+}
+.text{
+    color: white;
+}
+.item1:hover{
+    color: white;
+    font-weight: bold;
+    font-size: 13px;
+}
+.item2:hover{
+    color: white;
+    font-weight: bold;
+    font-size: 15px;
+}
+.anchor{
+  color: inherit;
+  text-decoration: none;
+}
